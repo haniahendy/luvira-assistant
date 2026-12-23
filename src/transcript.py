@@ -73,7 +73,10 @@ def main():
   h1 {{ font-size:21px; margin:0 0 6px; }}
   h2 {{ font-size:15px; margin:22px 0 8px; }}
   .muted {{ color:var(--muted); font-size:12.5px; }}
-  .msg {{ padding:10px 13px; border-radius:12px; margin-bottom:10px; font-size:14px; line-height:1.65; }}
+  .msg {{ padding:10px 13px; border-radius:12px; margin-bottom:10px; font-size:14px; line-height:1.65;
+          overflow-wrap:anywhere; word-break:break-word; max-width:100%; }}
+  body, .wrap {{ overflow-x:hidden; }}
+  code {{ overflow-wrap:anywhere; }}
   .user {{ background:#22303b; margin-inline-start:auto; max-width:88%; }}
   .bot {{ background:var(--card); border:1px solid var(--line); max-width:92%; }}
   .bot.fallback {{ border-color:#7a5a3a; }}

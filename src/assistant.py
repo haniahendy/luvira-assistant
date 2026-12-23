@@ -25,7 +25,7 @@ ADVICE = {"best", "suitable", "routine", "advice", "recommend",
           "مناسب", "مناسبه", "روتين", "افضل", "أفضل", "انصح", "نصيحه", "استخدم", "للبشره", "للبشرة", "ازاي", "إزاي"}
 MIN_COVERAGE = 0.25
 MIN_IDF = 1.8
-SAME_DOC_RATIO = 0.5
+SAME_DOC_RATIO = 0.7
 
 DISCLAIMER_AR = ("إجابة عامة، مش من صفحات لوفيرا: المعلومة اللي تحت من معرفة عامة عن العناية بالبشرة أو عن السوق "
                  "المصري، ومش سياسة الشركة ولا وعد منها.")
@@ -149,10 +149,10 @@ class Assistant:
         if price is not None:
             return price
         score, top = hits[0]
-        same = [c for s_, c in hits if c.get("kind") == top.get("kind") and s_ >= score * SAME_DOC_RATIO]
+        same = [c for s_, c in hits if c.get("url") == top.get("url") and s_ >= score * SAME_DOC_RATIO]
         # a whole-page passage is a retrieval target, not a quotable answer: prefer the section that carries the fact
-        sections = [c for c in same if c["section"] != "whole page"]
-        quoted = (sections or same)[:3]
+        sections = [c for c in same if c.get("quotable", True) and c["section"] != "whole page"]
+        quoted = (sections or same)[:4]
         ok, reason = gate.check(question, " ".join(c["section"] + " " + c["text"] for c in quoted),
                                 set().union(*[set(c["tokens"]) for c in quoted]), require_focus=False)
         if not ok:

@@ -61,8 +61,14 @@ def page_chunks():
     return [c for c in out if len(c["text"]) > 40]
 
 
+def _quotable(url):
+    """Marketing and landing pages stay searchable but are not quoted as an answer."""
+    path = url.replace("https://luviracosmetics.com", "").strip("/")
+    return path.startswith("policies/") or path.startswith("pages/") or path.startswith("products/")
+
+
 def _chunk(url, title, section, text):
-    return {"id": f"page:{url.split('/')[-1]}:{section[:40]}", "kind": "page",
+    return {"id": f"page:{url.split('/')[-1]}:{section[:40]}", "kind": "page", "quotable": _quotable(url),
             "lang": "ar" if re.search(r"[\u0621-\u064A]", text) else "en",
             "title": title.strip(), "section": section.strip(), "url": url, "text": clean(text)}
 
@@ -78,7 +84,7 @@ def page_docs():
         if len(body.strip()) < 120:
             continue
         out.append({"id": f"doc:{url.split('/')[-1]}", "kind": "page", "lang": "ar" if re.search(r"[\u0621-\u064A]", body) else "en",
-                    "title": title.strip(), "section": "whole page", "url": url,
+                    "title": title.strip(), "section": "whole page", "url": url, "quotable": False,
                     "text": clean(body)[:4000]})
     return out
 

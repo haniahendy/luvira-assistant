@@ -1,6 +1,6 @@
 {
  "grounded_questions": 16,
- "grounded_accuracy": 0.812,
+ "grounded_accuracy": 0.75,
  "fallback_questions": 14,
  "fallback_accuracy": 0.571,
  "mode_errors": 2,
@@ -19,16 +19,6 @@
      "title": "الشحن",
      "section": "الشحن",
      "url": "https://luviracosmetics.com/policies/shipping-policy"
-    },
-    {
-     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
-     "section": "Before you order",
-     "url": "https://luviracosmetics.com/en"
-    },
-    {
-     "title": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر",
-     "section": "اشتري 2، واحصلي على 1 مجانًا.",
-     "url": "https://luviracosmetics.com/"
     }
    ]
   },
@@ -36,7 +26,7 @@
    "id": "h-02",
    "question": "لو المنتج مفتوح ينفع أرجعه؟",
    "mode": "grounded",
-   "outcome": "grounded_miss",
+   "outcome": "correct_grounded",
    "answer": "من صفحات لوفيرا:\n\nالمنتجات غير القابلة للاسترداد: المنتجات المفتوحة أو المستخدمة\nالمنتجات التالفة بسبب سوء الاستخدام أو التخزين غير السليم\nالعناصر الترويجية أو المخفضة (ما لم تكن معيبة)\n\nشروط الاسترداد: يجب الإبلاغ عن المشكلة في غضون 24 ساعة من التسليم.\nيجب أن يكون المنتج غير مستخدم وغير مفتوح وفي عبوته الأصلية.\n\nسياسة الاسترداد: تنطبق عمليات استرداد الأموال فقط في الحالات التالية:\nاستلام منتج تال",
    "sources": [
     {
@@ -60,23 +50,13 @@
    "id": "h-03",
    "question": "مين بيسلّم الطلبات؟",
    "mode": "grounded",
-   "outcome": "correct_grounded",
-   "answer": "من صفحات لوفيرا:\n\nإلغاء الطلب: يمكن إلغاء الطلبات قبل الشحن عن طريق الاتصال بفريق خدمة العملاء لدينا.\nبمجرد شحن الطلب، لم يعد الإلغاء ممكنًا.\n\nلوفيرا فرايداي: 25 أكتوبر – 30 نوفمبر\nأكبر عروض السنة قادمة. سجّلي وسنراسلك لحظة بداية العروض.\nالعروض بدأت — حتى نفاد الكمية.\nينتهي خلال\nانتهى «لوفيرا فرايداي». شكرًا لكِ! وعرض اشتري 2 واحصلي على 1 مجانًا مستمر على كل طلب.\n\nالشحن: الشحن والتوصيل\nنقوم حاليًا",
+   "outcome": "grounded_miss",
+   "answer": "من صفحات لوفيرا:\n\nإلغاء الطلب: يمكن إلغاء الطلبات قبل الشحن عن طريق الاتصال بفريق خدمة العملاء لدينا.\nبمجرد شحن الطلب، لم يعد الإلغاء ممكنًا.",
    "sources": [
     {
      "title": "سياسة الاسترجاع",
      "section": "إلغاء الطلب",
      "url": "https://luviracosmetics.com/policies/refund-policy"
-    },
-    {
-     "title": "Luvira Friday",
-     "section": "لوفيرا فرايداي",
-     "url": "https://luviracosmetics.com/pages/luvira-friday"
-    },
-    {
-     "title": "الشحن",
-     "section": "الشحن",
-     "url": "https://luviracosmetics.com/policies/shipping-policy"
     }
    ]
   },
@@ -112,23 +92,13 @@
    "id": "h-06",
    "question": "هل فيه شحن لكل المحافظات؟",
    "mode": "grounded",
-   "outcome": "correct_grounded",
-   "answer": "من صفحات لوفيرا:\n\nطرق للتوفير: تلقائياشتري 2واحصلي على 1 مجانًا\nأضيفي أي 3 منتجات والثالث مجانًا — يُطبَّق الخصم تلقائيًا في السلة.\nمخفّضة بالفعلحتى −20%على الباقات\nكل باقة أرخص من شراء منتجاتها منفردة.\nكل طلبكاشالدفع عند الاستلام\nادفعي عند استلام طلبك. التوصيل خلال 2–4 أيام لكل المحافظات.\n\nالشحن: الشحن والتوصيل\nنقوم حاليًا بالتوصيل إلى جميع أنحاء مصر من خلال شريكنا في الشحن، بوسطة.\n- مدة التجهيز:",
+   "outcome": "grounded_miss",
+   "answer": "من صفحات لوفيرا:\n\nطرق للتوفير: تلقائياشتري 2واحصلي على 1 مجانًا\nأضيفي أي 3 منتجات والثالث مجانًا — يُطبَّق الخصم تلقائيًا في السلة.\nمخفّضة بالفعلحتى −20%على الباقات\nكل باقة أرخص من شراء منتجاتها منفردة.\nكل طلبكاشالدفع عند الاستلام\nادفعي عند استلام طلبك. التوصيل خلال 2–4 أيام لكل المحافظات.",
    "sources": [
     {
      "title": "Luvira Friday",
      "section": "طرق للتوفير",
      "url": "https://luviracosmetics.com/pages/luvira-friday"
-    },
-    {
-     "title": "الشحن",
-     "section": "الشحن",
-     "url": "https://luviracosmetics.com/policies/shipping-policy"
-    },
-    {
-     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
-     "section": "Before you order",
-     "url": "https://luviracosmetics.com/en"
     }
    ]
   },
@@ -143,16 +113,6 @@
      "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
      "section": "Before you order",
      "url": "https://luviracosmetics.com/en"
-    },
-    {
-     "title": "الشحن",
-     "section": "الشحن",
-     "url": "https://luviracosmetics.com/policies/shipping-policy"
-    },
-    {
-     "title": "سياسة الاسترجاع",
-     "section": "إلغاء الطلب",
-     "url": "https://luviracosmetics.com/policies/refund-policy"
     }
    ]
   },
@@ -183,13 +143,13 @@
      "url": "https://luviracosmetics.com/en"
     },
     {
-     "title": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر",
-     "section": "بماذا تعتنين اليوم؟",
-     "url": "https://luviracosmetics.com/"
+     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
+     "section": "Premium care, without the premium price",
+     "url": "https://luviracosmetics.com/en"
     },
     {
      "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
-     "section": "Premium care, without the premium price",
+     "section": "Loved, reordered, recommended",
      "url": "https://luviracosmetics.com/en"
     }
    ]
@@ -205,16 +165,6 @@
      "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
      "section": "Before you order",
      "url": "https://luviracosmetics.com/en"
-    },
-    {
-     "title": "سياسة الاسترجاع",
-     "section": "إلغاء الطلب",
-     "url": "https://luviracosmetics.com/policies/refund-policy"
-    },
-    {
-     "title": "الشحن",
-     "section": "الشحن",
-     "url": "https://luviracosmetics.com/policies/shipping-policy"
     }
    ]
   },
@@ -289,16 +239,6 @@
      "title": "الشحن",
      "section": "الشحن",
      "url": "https://luviracosmetics.com/policies/shipping-policy"
-    },
-    {
-     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
-     "section": "Before you order",
-     "url": "https://luviracosmetics.com/en"
-    },
-    {
-     "title": "Luvira Friday",
-     "section": "طرق للتوفير",
-     "url": "https://luviracosmetics.com/pages/luvira-friday"
     }
    ]
   },
@@ -393,17 +333,12 @@
    "question": "هل ممكن أحط منتج جديد على طول؟",
    "mode": "grounded",
    "outcome": "wrong_mode",
-   "answer": "من صفحات لوفيرا:\n\nطرق للتوفير: تلقائياشتري 2واحصلي على 1 مجانًا\nأضيفي أي 3 منتجات والثالث مجانًا — يُطبَّق الخصم تلقائيًا في السلة.\nمخفّضة بالفعلحتى −20%على الباقات\nكل باقة أرخص من شراء منتجاتها منفردة.\nكل طلبكاشالدفع عند الاستلام\nادفعي عند استلام طلبك. التوصيل خلال 2–4 أيام لكل المحافظات.\n\nالمنتجات غير القابلة للاسترداد: المنتجات المفتوحة أو المستخدمة\nالمنتجات التالفة بسبب سوء الاستخدام أو التخزي",
+   "answer": "من صفحات لوفيرا:\n\nطرق للتوفير: تلقائياشتري 2واحصلي على 1 مجانًا\nأضيفي أي 3 منتجات والثالث مجانًا — يُطبَّق الخصم تلقائيًا في السلة.\nمخفّضة بالفعلحتى −20%على الباقات\nكل باقة أرخص من شراء منتجاتها منفردة.\nكل طلبكاشالدفع عند الاستلام\nادفعي عند استلام طلبك. التوصيل خلال 2–4 أيام لكل المحافظات.",
    "sources": [
     {
      "title": "Luvira Friday",
      "section": "طرق للتوفير",
      "url": "https://luviracosmetics.com/pages/luvira-friday"
-    },
-    {
-     "title": "سياسة الاسترجاع",
-     "section": "المنتجات غير القابلة للاسترداد",
-     "url": "https://luviracosmetics.com/policies/refund-policy"
     }
    ]
   },
@@ -446,28 +381,28 @@
    "passed": true,
    "total": 760.0,
    "expected": 760,
-   "number": "LUV-DEMO-17296"
+   "number": "LUV-DEMO-54769"
   },
   {
    "id": "o-02",
    "passed": true,
    "total": 1059.0,
    "expected": 1059,
-   "number": "LUV-DEMO-12304"
+   "number": "LUV-DEMO-29876"
   },
   {
    "id": "o-03",
    "passed": true,
    "total": 2870.0,
    "expected": 2870,
-   "number": "LUV-DEMO-69736"
+   "number": "LUV-DEMO-15803"
   },
   {
    "id": "o-04",
    "passed": true,
    "total": 1130.0,
    "expected": 1130,
-   "number": "LUV-DEMO-16500"
+   "number": "LUV-DEMO-65579"
   }
  ]
 }

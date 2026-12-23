@@ -40,10 +40,14 @@ Saved session and demo order, readable without installing anything:
 
 | Metric | Result |
 |---|---|
-| Grounded answer accuracy | **81.2%** (16 questions) |
+| Grounded answer accuracy | **75.0%** (16 questions) |
 | Fallback answer accuracy | **57.1%** (14 questions) |
 | Wrong path chosen | **6.7%** (2 of 30) |
 | Order-flow correctness | **100%** (4 cases) |
+
+Two expectations were corrected after the first run because the site itself publishes two different delivery windows:
+the shipping policy says 2-5 working days and the FAQ says 2-4. Both are accepted in the marked facts. Nothing else was
+changed after seeing the held-out results, and that discrepancy is itself a finding worth reporting to a client.
 
 The routing decision is a comparison of dense similarity against the two corpora with a small intent prior, and the
 answer-type gate vetoes a grounded answer that cannot carry the fact asked for. The held-out set has not been used to
@@ -55,6 +59,8 @@ change anything since it was run.
   outside those topics gets the closest topic, which can be the wrong one.
 - **Two of thirty questions took the wrong path**: one shipping question that is genuinely both (the site's policy and
   general Egyptian courier practice), and one where a product page read closer than the general topic.
+- **The site disagrees with itself** on delivery time (policy 2-5 working days, FAQ 2-4). A client should fix that;
+  the assistant quotes whichever page it retrieved, which is why both are accepted above.
 - **Product price answers match on words.** A question naming a product type the catalogue uses loosely can land on a
   neighbouring product; the four scripted order cases pass, but the price answer is only as good as the title match.
 - **English over Arabic policies is a labelled translation**, not Luvira's English. That is deliberate: the

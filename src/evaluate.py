@@ -30,7 +30,9 @@ def main():
             ok = r["mode"] == "fallback" and any(flat(g) in body for g in item["general"])
             outcome = "correct_fallback" if ok else ("wrong_mode" if r["mode"] != "fallback" else "fallback_miss")
         else:
-            ok = r["mode"] == "grounded" and all(flat(f) in body for f in item["facts"])
+            def fact_ok(f):
+                return any(flat(alt) in body for alt in (f if isinstance(f, list) else [f]))
+            ok = r["mode"] == "grounded" and all(fact_ok(f) for f in item["facts"])
             outcome = "correct_grounded" if ok else ("wrong_mode" if r["mode"] != "grounded" else "grounded_miss")
         rows.append({"id": item["id"], "question": item["question"], "mode": r["mode"], "outcome": outcome,
                      "answer": r["answer"][:400], "sources": r.get("sources", [])})
