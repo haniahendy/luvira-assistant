@@ -1,0 +1,364 @@
+{
+ "grounded_questions": 12,
+ "grounded_accuracy": 0.75,
+ "fallback_questions": 8,
+ "fallback_accuracy": 0.625,
+ "mode_errors": 2,
+ "mode_error_rate": 0.1,
+ "order_cases": 4,
+ "order_pass_rate": 1.0,
+ "rows": [
+  {
+   "id": "g-01",
+   "question": "الشحن بياخد كام يوم؟",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "من صفحات لوفيرا:\n\nالشحن: الشحن والتوصيل\nنقوم حاليًا بالتوصيل إلى جميع أنحاء مصر من خلال شريكنا في الشحن، بوسطة.\n- مدة التجهيز: يتم تجهيز الطلبات وتسليمها لشركة الشحن خلال 1-2 يوم عمل.\n- مدة التوصيل: تصل معظم الطلبات خلال 2-5 أيام عمل، حسب المحافظة. عادةً ما يكون التوصيل في القاهرة والجيزة أسرع من باقي المناطق.\n- رسوم التوصيل: تُحسب عند إتمام الطلب حسب موقعك.\n- الدفع عند الاستلام: متاح الدفع عند ال",
+   "sources": [
+    {
+     "title": "الشحن",
+     "section": "الشحن",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "الشحن",
+     "section": "whole page",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
+     "section": "Before you order",
+     "url": "https://luviracosmetics.com/en"
+    }
+   ]
+  },
+  {
+   "id": "g-02",
+   "question": "الاسترجاع خلال كام يوم؟",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "من صفحات لوفيرا:\n\nعملية الاسترداد: بمجرد الموافقة، ستتم معالجة المبالغ المستردة في غضون 7-14 يوم عمل.\nسيتم إصدار المبالغ المستردة باستخدام طريقة الدفع الأصلية أو رصيد المتجر، حسب الحالة.\nلبدء عملية إرجاع، راسلنا عبر واتساب برقم طلبك وسنوجهك للخطوات التالية.\n\nالشحن: الشحن والتوصيل\nنقوم حاليًا بالتوصيل إلى جميع أنحاء مصر من خلال شريكنا في الشحن، بوسطة.\n- مدة التجهيز: يتم تجهيز الطلبات وتسليمها لشركة",
+   "sources": [
+    {
+     "title": "سياسة الاسترجاع",
+     "section": "عملية الاسترداد",
+     "url": "https://luviracosmetics.com/policies/refund-policy"
+    },
+    {
+     "title": "الشحن",
+     "section": "الشحن",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "سياسة الاسترجاع",
+     "section": "شروط الاسترداد",
+     "url": "https://luviracosmetics.com/policies/refund-policy"
+    }
+   ]
+  },
+  {
+   "id": "g-03",
+   "question": "بتشحنوا لمحافظات تانية؟",
+   "mode": "fallback",
+   "outcome": "wrong_mode",
+   "answer": "إجابة عامة، مش من صفحات لوفيرا: المعلومة اللي تحت من معرفة عامة عن العناية بالبشرة أو عن السوق المصري، ومش سياسة الشركة ولا وعد منها.\n\nالشحن في مصر عموماً: الكوريير عادةً بيوصل في 2 لـ 7 أيام عمل حسب المحافظة، والدفع عند الاستلام شائع. دي أعراف السوق مش شروط لوفيرا. Couriers usually deliver within 2 to 7 working days depending on the governorate, and cash on delivery is common. These are general m",
+   "sources": []
+  },
+  {
+   "id": "g-04",
+   "question": "How long does delivery take?",
+   "mode": "grounded",
+   "outcome": "grounded_miss",
+   "answer": "From Luvira's pages:\n\nBefore you order: How fast is delivery?+\nOrders arrive in 2–4 working days to every governorate in Egypt. You get a WhatsApp message when your order ships.\nCan I pay cash on delivery?+\nYes. Pay cash when your order arrives, or pay online by card or mobile wallet, secured by Paymob.\nHow does Buy 2, get 1 free work?+\nAdd any 3 products to your cart and the third one is free. Th",
+   "sources": [
+    {
+     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
+     "section": "Before you order",
+     "url": "https://luviracosmetics.com/en"
+    },
+    {
+     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
+     "section": "A full routine, up to 20% less.",
+     "url": "https://luviracosmetics.com/en"
+    },
+    {
+     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
+     "section": "Even, radiant skin, gently.",
+     "url": "https://luviracosmetics.com/en"
+    }
+   ]
+  },
+  {
+   "id": "g-05",
+   "question": "What is the return window?",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "Luvira publishes this policy in Arabic. The Arabic wording is quoted verbatim below; the line marked 'translation' is a working translation by this demo, not Luvira's own English text.\n\nعملية الاسترداد: بمجرد الموافقة، ستتم معالجة المبالغ المستردة في غضون 7-14 يوم عمل.\nسيتم إصدار المبالغ المستردة باستخدام طريقة الدفع الأصلية أو رصيد المتجر، حسب الحالة.\nلبدء عملية إرجاع، راسلنا عبر واتساب برقم طلبك",
+   "sources": [
+    {
+     "title": "سياسة الاسترجاع",
+     "section": "عملية الاسترداد",
+     "url": "https://luviracosmetics.com/policies/refund-policy"
+    }
+   ]
+  },
+  {
+   "id": "g-06",
+   "question": "مين شركة الشحن بتاعتكم؟",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "من صفحات لوفيرا:\n\nالشحن: الشحن والتوصيل\nنقوم حاليًا بالتوصيل إلى جميع أنحاء مصر من خلال شريكنا في الشحن، بوسطة.\n- مدة التجهيز: يتم تجهيز الطلبات وتسليمها لشركة الشحن خلال 1-2 يوم عمل.\n- مدة التوصيل: تصل معظم الطلبات خلال 2-5 أيام عمل، حسب المحافظة. عادةً ما يكون التوصيل في القاهرة والجيزة أسرع من باقي المناطق.\n- رسوم التوصيل: تُحسب عند إتمام الطلب حسب موقعك.\n- الدفع عند الاستلام: متاح الدفع عند ال",
+   "sources": [
+    {
+     "title": "الشحن",
+     "section": "الشحن",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "الشحن",
+     "section": "whole page",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "سياسة الاسترجاع",
+     "section": "إلغاء الطلب",
+     "url": "https://luviracosmetics.com/policies/refund-policy"
+    }
+   ]
+  },
+  {
+   "id": "g-07",
+   "question": "Which courier do you use?",
+   "mode": "grounded",
+   "outcome": "grounded_miss",
+   "answer": "From Luvira's pages:\n\nBefore you order: How fast is delivery?+\nOrders arrive in 2–4 working days to every governorate in Egypt. You get a WhatsApp message when your order ships.\nCan I pay cash on delivery?+\nYes. Pay cash when your order arrives, or pay online by card or mobile wallet, secured by Paymob.\nHow does Buy 2, get 1 free work?+\nAdd any 3 products to your cart and the third one is free. Th",
+   "sources": [
+    {
+     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
+     "section": "Before you order",
+     "url": "https://luviracosmetics.com/en"
+    },
+    {
+     "title": "سياسة الخصوصية",
+     "section": "عمليات النقل الدولية",
+     "url": "https://luviracosmetics.com/policies/privacy-policy"
+    },
+    {
+     "title": "الشحن",
+     "section": "الشحن",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    }
+   ]
+  },
+  {
+   "id": "g-08",
+   "question": "بكام بلسم الشعر؟",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "من صفحة المنتج على موقع لوفيرا:\n\nبلسم للشعر — 300 مل: 350 جنيه.",
+   "sources": [
+    {
+     "title": "بلسم للشعر — 300 مل",
+     "section": "بلسم",
+     "url": "https://luviracosmetics.com/products/luvira-conditioner-300ml"
+    }
+   ]
+  },
+  {
+   "id": "g-09",
+   "question": "سعر سيروم تفتيح الوجه كام؟",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "من صفحة المنتج على موقع لوفيرا:\n\nسيروم تفتيح الوجه — 30 مل: 390 جنيه.",
+   "sources": [
+    {
+     "title": "سيروم تفتيح الوجه — 30 مل",
+     "section": "سيروم",
+     "url": "https://luviracosmetics.com/products/luvira-whitening-face-serum-30ml"
+    }
+   ]
+  },
+  {
+   "id": "g-10",
+   "question": "How much is the body mist?",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "From Luvira's pages:\n\nReal messages, real results: What our customers sent us after trying Luvira.\nLuvira customer\n![WhatsApp message from a customer](https://luviracosmetics.com/cdn/shop/files/review2_01d30dd1-e5bc-4a6c-95f7-6ac9b106589e.jpg?v=1796590572&width=700) Tap to read![](https://luviracosmetics.com/cdn/shop/files/whiteinig_cream.jpg?v=1793122382&width=100) Ordered Sensitive Area Whitenin",
+   "sources": [
+    {
+     "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
+     "section": "Real messages, real results",
+     "url": "https://luviracosmetics.com/en"
+    },
+    {
+     "title": "collections.json",
+     "section": "whole page",
+     "url": "https://luviracosmetics.com/collections.json"
+    },
+    {
+     "title": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر",
+     "section": "بماذا تعتنين اليوم؟",
+     "url": "https://luviracosmetics.com/"
+    }
+   ]
+  },
+  {
+   "id": "g-11",
+   "question": "مين مؤسس لوفيرا؟",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "من صفحات لوفيرا:\n\nلوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر: لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر – Luvira cosmetics\nصُنع في مصر · 01 / 03\n\nانضمي لقائمة لوفيرا: تواصل معناواتساب 0105 580 0587 info@luviracosmetics.comيوميًا، 10 صباحًا – 10 مساءً\n\nانضمي لقائمة لوفيرا: كوني أول من يعرف عن المنتجات الجديدة والعروض و«لوفيرا فرايداي».\nتواصل معناواتساب 0105 580 0587 info@luviracosmetics.co",
+   "sources": [
+    {
+     "title": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر",
+     "section": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر",
+     "url": "https://luviracosmetics.com/"
+    },
+    {
+     "title": "الشحن",
+     "section": "انضمي لقائمة لوفيرا",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "جهات الاتصال",
+     "section": "انضمي لقائمة لوفيرا",
+     "url": "https://luviracosmetics.com/pages/contact"
+    }
+   ]
+  },
+  {
+   "id": "g-12",
+   "question": "بتقبلوا الدفع عند الاستلام؟",
+   "mode": "grounded",
+   "outcome": "correct_grounded",
+   "answer": "من صفحات لوفيرا:\n\nلوفيرا فرايداي: إمتى لوفيرا فرايداي؟+\nمن 25 أكتوبر لحد 30 نوفمبر — العروض شغّالة دلوقتي.\nكيف أحصل على الخصم؟+\nعرض «اشتري 2 واحصلي على 1 مجانًا» يُطبَّق تلقائيًا في السلة — بدون كود. وترين السعر النهائي دائمًا قبل الدفع.\nهل يمكنني الدفع عند الاستلام؟+\nنعم. ادفعي نقدًا عند استلام طلبك، أو أونلاين بالبطاقة أو المحفظة الإلكترونية.\nعندك أسئلة أخرى؟ اسألينا على واتساب\nالتوصيل خلال 2–4 ",
+   "sources": [
+    {
+     "title": "Luvira Friday",
+     "section": "لوفيرا فرايداي",
+     "url": "https://luviracosmetics.com/pages/luvira-friday"
+    },
+    {
+     "title": "الشحن",
+     "section": "الشحن",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر",
+     "section": "قبل أن تطلبي",
+     "url": "https://luviracosmetics.com/"
+    }
+   ]
+  },
+  {
+   "id": "f-01",
+   "question": "هل السيروم مناسب للبشرة الدهنية؟",
+   "mode": "fallback",
+   "outcome": "correct_fallback",
+   "answer": "إجابة عامة، مش من صفحات لوفيرا: المعلومة اللي تحت من معرفة عامة عن العناية بالبشرة أو عن السوق المصري، ومش سياسة الشركة ولا وعد منها.\n\nالبشرة الدهنية: غسول جل لطيف مرتين في اليوم، مرطب خفيف خالي من الزيوت، وسيروم نياسيناميد أو ساليسيليك أسيد كام مرة في الأسبوع. Oily skin usually does better with a gentle gel cleanser twice a day, a light oil-free moisturiser and a niacinamide or salicylic acid ser",
+   "sources": []
+  },
+  {
+   "id": "f-02",
+   "question": "What is the best routine for oily skin?",
+   "mode": "fallback",
+   "outcome": "correct_fallback",
+   "answer": "General answer, not from Luvira's pages: the note below is general skincare or Egyptian-market knowledge, not the company's policy or a promise from them.\n\nالبشرة الدهنية: غسول جل لطيف مرتين في اليوم، مرطب خفيف خالي من الزيوت، وسيروم نياسيناميد أو ساليسيليك أسيد كام مرة في الأسبوع. Oily skin usually does better with a gentle gel cleanser twice a day, a light oil-free moisturiser and a niacinamide ",
+   "sources": []
+  },
+  {
+   "id": "f-03",
+   "question": "How often should I use sunscreen?",
+   "mode": "fallback",
+   "outcome": "fallback_miss",
+   "answer": "General answer, not from Luvira's pages: the note below is general skincare or Egyptian-market knowledge, not the company's policy or a promise from them.\n\nالسيروم الجديد: ابدئي يوم بعد يوم لمدة أسبوعين، وبعدين كل يوم لو البشرة استحملت. Start every other evening for two weeks, then move to nightly if the skin tolerates it. Apply before moisturiser and always use sunscreen in the morning.",
+   "sources": []
+  },
+  {
+   "id": "f-04",
+   "question": "إزاي أختبر منتج جديد على بشرتي؟",
+   "mode": "fallback",
+   "outcome": "correct_fallback",
+   "answer": "إجابة عامة، مش من صفحات لوفيرا: المعلومة اللي تحت من معرفة عامة عن العناية بالبشرة أو عن السوق المصري، ومش سياسة الشركة ولا وعد منها.\n\nالبشرة الحساسة: اختبري أي منتج جديد على الساعد الداخلي 24 ساعة الأول، وجربي منتج واحد جديد كل مرة، وفضلي اللي من غير عطر. Patch-test a new product on the inner forearm for 24 hours first. Introduce one new product at a time, and prefer fragrance-free formulas.",
+   "sources": []
+  },
+  {
+   "id": "f-05",
+   "question": "How long can I keep an opened serum?",
+   "mode": "fallback",
+   "outcome": "fallback_miss",
+   "answer": "General answer, not from Luvira's pages: the note below is general skincare or Egyptian-market knowledge, not the company's policy or a promise from them.\n\nالسيروم الجديد: ابدئي يوم بعد يوم لمدة أسبوعين، وبعدين كل يوم لو البشرة استحملت. Start every other evening for two weeks, then move to nightly if the skin tolerates it. Apply before moisturiser and always use sunscreen in the morning.",
+   "sources": []
+  },
+  {
+   "id": "f-06",
+   "question": "هل الشحن السريع متاح في مصر عموماً؟",
+   "mode": "grounded",
+   "outcome": "wrong_mode",
+   "answer": "من صفحات لوفيرا:\n\nالشحن: الشحن والتوصيل\nنقوم حاليًا بالتوصيل إلى جميع أنحاء مصر من خلال شريكنا في الشحن، بوسطة.\n- مدة التجهيز: يتم تجهيز الطلبات وتسليمها لشركة الشحن خلال 1-2 يوم عمل.\n- مدة التوصيل: تصل معظم الطلبات خلال 2-5 أيام عمل، حسب المحافظة. عادةً ما يكون التوصيل في القاهرة والجيزة أسرع من باقي المناطق.\n- رسوم التوصيل: تُحسب عند إتمام الطلب حسب موقعك.\n- الدفع عند الاستلام: متاح الدفع عند ال",
+   "sources": [
+    {
+     "title": "الشحن",
+     "section": "الشحن",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "الشحن",
+     "section": "whole page",
+     "url": "https://luviracosmetics.com/policies/shipping-policy"
+    },
+    {
+     "title": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر",
+     "section": "اشتري 2، واحصلي على 1 مجانًا.",
+     "url": "https://luviracosmetics.com/"
+    }
+   ]
+  },
+  {
+   "id": "f-07",
+   "question": "Is hair fall normal?",
+   "mode": "fallback",
+   "outcome": "correct_fallback",
+   "answer": "General answer, not from Luvira's pages: the note below is general skincare or Egyptian-market knowledge, not the company's policy or a promise from them.\n\nتساقط الشعر: 50 لـ 100 شعرة في اليوم طبيعي. التساقط المفاجئ أو مع حكة في فروة الرأس يستاهل دكتور جلدية. Daily shedding of 50 to 100 hairs is normal. Sudden or patchy loss, or loss with scalp itching, is worth a dermatologist's look. Shampoo fre",
+   "sources": []
+  },
+  {
+   "id": "f-08",
+   "question": "إيه أفضل روتين للشعر المتقصف؟",
+   "mode": "fallback",
+   "outcome": "correct_fallback",
+   "answer": "إجابة عامة، مش من صفحات لوفيرا: المعلومة اللي تحت من معرفة عامة عن العناية بالبشرة أو عن السوق المصري، ومش سياسة الشركة ولا وعد منها.\n\nتساقط الشعر: 50 لـ 100 شعرة في اليوم طبيعي. التساقط المفاجئ أو مع حكة في فروة الرأس يستاهل دكتور جلدية. Daily shedding of 50 to 100 hairs is normal. Sudden or patchy loss, or loss with scalp itching, is worth a dermatologist's look. Shampoo frequency matters less t",
+   "sources": []
+  }
+ ],
+ "orders": [
+  {
+   "id": "o-01",
+   "passed": true,
+   "total": 760.0,
+   "expected": 760,
+   "number": "LUV-DEMO-61478"
+  },
+  {
+   "id": "o-02",
+   "passed": true,
+   "total": 1059.0,
+   "expected": 1059,
+   "number": "LUV-DEMO-31005"
+  },
+  {
+   "id": "o-03",
+   "passed": true,
+   "total": 2870.0,
+   "expected": 2870,
+   "number": "LUV-DEMO-76917"
+  },
+  {
+   "id": "o-04",
+   "passed": true,
+   "total": 1130.0,
+   "expected": 1130,
+   "number": "LUV-DEMO-18344"
+  }
+ ]
+}

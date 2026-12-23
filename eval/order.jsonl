@@ -1,0 +1,4 @@
+{"id":"o-01","items":[["بلسم",2]],"city":"الجيزة","payment":"cod","expect_subtotal":700,"expect_shipping":60,"expect_total":760}
+{"id":"o-02","items":[["مجموعة التوهج",1]],"city":"القاهرة","payment":"card_demo","expect_subtotal":999,"expect_shipping":60,"expect_total":1059}
+{"id":"o-03","items":[["مجموعة لوفيرا الكاملة",1]],"city":"الإسكندرية","payment":"cod","expect_subtotal":2870,"expect_shipping":0,"expect_total":2870}
+{"id":"o-04","items":[["سيروم تفتيح",2],["بلسم",1]],"city":"المنصورة","payment":"cod","expect_subtotal":1130,"expect_shipping":0,"expect_total":1130}

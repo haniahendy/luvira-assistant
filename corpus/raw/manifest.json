@@ -1,0 +1,85 @@
+{
+ "company": "Luvira Cosmetics",
+ "site": "https://luviracosmetics.com",
+ "crawled": "2026-12-23",
+ "note": "Public pages read with a browser-like fetcher; product catalogue from the store JSON endpoints.",
+ "sources": [
+  {
+   "url": "https://luviracosmetics.com/policies/refund-policy",
+   "title": "سياسة الاسترجاع\n – Luvira cosmetics",
+   "chars": 1073,
+   "error": null,
+   "sha256": "6106123d5d747fdb"
+  },
+  {
+   "url": "https://luviracosmetics.com/policies/shipping-policy",
+   "title": "الشحن\n – Luvira cosmetics",
+   "chars": 744,
+   "error": null,
+   "sha256": "465eac4b8a90c449"
+  },
+  {
+   "url": "https://luviracosmetics.com/policies/terms-of-service",
+   "title": "شروط الخدمة\n – Luvira cosmetics",
+   "chars": 601,
+   "error": null,
+   "sha256": "7311a1bb435565b0"
+  },
+  {
+   "url": "https://luviracosmetics.com/policies/privacy-policy",
+   "title": "سياسة الخصوصية\n – Luvira cosmetics",
+   "chars": 12548,
+   "error": null,
+   "sha256": "7fbbbabcea0256d7"
+  },
+  {
+   "url": "https://luviracosmetics.com/pages/about-us",
+   "title": "معلومات عنا\n – Luvira cosmetics",
+   "chars": 630,
+   "error": null,
+   "sha256": "f9be2233e9bcd406"
+  },
+  {
+   "url": "https://luviracosmetics.com/pages/contact",
+   "title": "جهات الاتصال\n – Luvira cosmetics",
+   "chars": 453,
+   "error": null,
+   "sha256": "6dcb35369237bfc8"
+  },
+  {
+   "url": "https://luviracosmetics.com/collections.json",
+   "title": "collections.json",
+   "chars": 2509,
+   "error": null,
+   "sha256": "fecd2e9924db12c2"
+  },
+  {
+   "url": "https://luviracosmetics.com/pages/luvira-friday",
+   "title": "Luvira Friday\n – Luvira cosmetics",
+   "chars": 1620,
+   "error": null,
+   "sha256": "4776909e6b6345db"
+  },
+  {
+   "url": "https://luviracosmetics.com/en",
+   "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
+   "chars": 8106,
+   "error": null,
+   "sha256": "2bb2679d57fe0cd1"
+  },
+  {
+   "url": "https://luviracosmetics.com/",
+   "title": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر\n – Luvira cosmetics",
+   "chars": 5405,
+   "error": null,
+   "sha256": "4164b440fc7620ea"
+  },
+  {
+   "url": "https://luviracosmetics.com/products.json",
+   "title": "product catalogue",
+   "chars": 97811,
+   "error": null,
+   "sha256": "6445b8fd2f8bf7a1"
+  }
+ ]
+}

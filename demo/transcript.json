@@ -1,0 +1,26 @@
+{
+ "session": [
+  "بكام شامبو لوفيرا؟",
+  "الشحن بياخد كام يوم؟",
+  "الاسترجاع خلال كام يوم؟",
+  "How long does delivery take?",
+  "بشرتي دهنية، إيه أحسن روتين؟",
+  "How often should I use sunscreen?",
+  "مين بيسلّم الطلبات؟"
+ ],
+ "order": {
+  "ok": true,
+  "order_number": "LUV-DEMO-26784",
+  "subtotal": 1010.0,
+  "shipping": 0.0,
+  "total": 1010.0,
+  "payment": "cod",
+  "address": {
+   "name": "عميل تجريبي",
+   "phone": "01000000000",
+   "city": "الجيزة",
+   "address": "عنوان تجريبي"
+  },
+  "notice": "طلب تجريبي محلي: لم يتم إرسال أي شيء إلى لوفيرا ولا تم إنشاء طلب حقيقي."
+ }
+}

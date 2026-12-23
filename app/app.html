@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مساعد لوفيرا (عرض تجريبي مستقل)</title>
+<style>
+  :root { --bg:#0f1419; --card:#161d24; --line:#243039; --ink:#eef2f6; --muted:#93a4b4; --accent:#5cc8a1; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  .wrap { max-width:860px; margin:0 auto; padding:20px 16px 48px; }
+  .banner { border:1px solid #7a5a3a; background:#1d1712; color:#e8c9a0; border-radius:10px; padding:10px 12px; font-size:13px; margin-bottom:16px; }
+  h1 { font-size:20px; margin:0 0 6px; }
+  .muted { color:var(--muted); font-size:12.5px; }
+  .tabs { display:flex; gap:8px; margin:14px 0; }
+  .tabs button { background:#1b242c; color:var(--ink); border:1px solid var(--line); border-radius:9px; padding:8px 14px; cursor:pointer; font:inherit; }
+  .tabs button.active { background:var(--accent); color:#08120e; font-weight:600; }
+  #chat, #shop { display:none; }
+  #chat.on, #shop.on { display:block; }
+  .msg { padding:10px 13px; border-radius:12px; margin-bottom:10px; font-size:14px; line-height:1.6; white-space:pre-wrap; max-width:92%; }
+  .user { background:#22303b; margin-inline-start:auto; }
+  .bot { background:var(--card); border:1px solid var(--line); }
+  .bot.fallback { border-color:#7a5a3a; }
+  .meta { font-size:11px; color:var(--muted); margin-top:6px; }
+  form.inline { display:flex; gap:8px; margin-top:10px; }
+  input, select { background:#0c1218; color:var(--ink); border:1px solid var(--line); border-radius:9px; padding:10px; font:inherit; font-size:14px; }
+  input[type=text] { flex:1; }
+  button.primary { background:var(--accent); color:#08120e; border:0; border-radius:9px; padding:10px 16px; font:inherit; font-weight:600; cursor:pointer; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:12px; font-size:13.5px; }
+  .total { font-size:16px; font-weight:700; }
+  .ok { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner">عرض تجريبي مستقل، غير تابع للوفيرا. مفيش أي طلب بيتعمل عندهم ومفيش أي حاجة بتتبعت لموقعهم؛ الدفع والتأكيد هنا محاكاة، ورقم الطلب تجريبي.</div>
+  <h1>مساعد لوفيرا</h1>
+  <p class="muted">إجابات من صفحات لوفيرا المنشورة، مع الاقتباس والمصدر. لو السؤال مش موجود في صفحاتهم، الإجابة بتيجي من معرفة عامة ومكتوب قدامها إنها مش من صفحاتهم.</p>
+  <div class="tabs">
+    <button id="tab-chat" class="active">اسأل</button>
+    <button id="tab-shop">طلب تجريبي</button>
+  </div>
+  <div id="chat" class="on">
+    <div id="log"></div>
+    <form class="inline" id="ask-form">
+      <input id="q" type="text" placeholder="اسأل عن الشحن أو الاسترجاع أو سعر منتج أو العناية بالبشرة">
+      <button class="primary" type="submit">اسأل</button>
+    </form>
+  </div>
+  <div id="shop">
+    <div class="card">
+      <div class="row"><input id="item" type="text" placeholder="اسم المنتج (مثال: شامبو)"><input id="qty" type="text" value="1" style="width:70px"><button class="primary" id="add">أضف</button></div>
+      <div id="basket" class="muted">السلة فاضية</div>
+    </div>
+    <div class="card">
+      <div class="row"><input id="name" type="text" placeholder="الاسم"><input id="phone" type="text" placeholder="الموبايل"></div>
+      <div class="row"><input id="city" type="text" placeholder="المحافظة"><input id="addr" type="text" placeholder="العنوان"></div>
+      <div class="row">
+        <select id="pay"><option value="cod">الدفع عند الاستلام</option><option value="card_demo">كارت (محاكاة)</option></select>
+        <button class="primary" id="save">حفظ البيانات</button>
+      </div>
+      <div id="summary" class="muted"></div>
+      <div class="row" style="margin-top:10px"><button class="primary" id="confirm">تأكيد الطلب التجريبي</button></div>
+      <div id="done"></div>
+    </div>
+  </div>
+</div>
+<script>
+const log = document.getElementById("log");
+document.getElementById("tab-chat").onclick = () => show("chat");
+document.getElementById("tab-shop").onclick = () => show("shop");
+function show(which) {
+  for (const [id, on] of [["chat", which === "chat"], ["shop", which === "shop"]]) {
+    document.getElementById(id).classList.toggle("on", on);
+  }
+  document.getElementById("tab-chat").classList.toggle("active", which === "chat");
+  document.getElementById("tab-shop").classList.toggle("active", which === "shop");
+}
+function bubble(text, cls, meta) {
+  const d = document.createElement("div");
+  d.className = "msg " + cls; d.textContent = text;
+  if (meta) { const m = document.createElement("div"); m.className = "meta"; m.textContent = meta; d.appendChild(m); }
+  log.appendChild(d);
+}
+document.getElementById("ask-form").onsubmit = async e => {
+  e.preventDefault();
+  const input = document.getElementById("q"); const question = input.value.trim(); if (!question) return;
+  input.value = ""; bubble(question, "user");
+  const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question }) });
+  const d = await r.json();
+  const meta = d.mode === "grounded" ? "المصدر: " + d.sources.map(s => s.section + " — " + s.url).join(" | ") : "مش من صفحات لوفيرا";
+  bubble(d.answer, "bot" + (d.mode === "fallback" ? " fallback" : ""), meta);
+};
+document.getElementById("add").onclick = async () => {
+  const r = await fetch("/order/add", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ item: document.getElementById("item").value, qty: document.getElementById("qty").value }) });
+  const d = await r.json();
+  document.getElementById("basket").textContent = d.ok ? `أضفنا ${d.item} — الإجمالي قبل الشحن ${d.subtotal} جنيه` : d.message;
+};
+document.getElementById("save").onclick = async () => {
+  const body = { name: name.value, phone: phone.value, city: city.value, address: addr.value };
+  await fetch("/order/address", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  await fetch("/order/payment", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ method: document.getElementById("pay").value }) });
+  const s = await (await fetch("/order")).json();
+  document.getElementById("summary").textContent =
+    `المجموع ${s.subtotal} جنيه، الشحن ${s.shipping} جنيه، الإجمالي ${s.total} جنيه`;
+};
+document.getElementById("confirm").onclick = async () => {
+  const d = await (await fetch("/order/confirm", { method: "POST" })).json();
+  document.getElementById("done").innerHTML = d.ok
+    ? `<p class="ok">تم تأكيد الطلب التجريبي ${d.order_number}</p><p class="muted">${d.notice}</p>`
+    : `<p class="muted">${d.message}</p>`;
+};
+</script>
+</body>
+</html>

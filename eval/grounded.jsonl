@@ -1,0 +1,20 @@
+{"id":"g-01","lang":"ar","question":"الشحن بياخد كام يوم؟","facts":["2-5"]}
+{"id":"g-02","lang":"ar","question":"الاسترجاع خلال كام يوم؟","facts":["14"]}
+{"id":"g-03","lang":"ar","question":"بتشحنوا لمحافظات تانية؟","facts":["مصر"]}
+{"id":"g-04","lang":"en","question":"How long does delivery take?","facts":["2-5"]}
+{"id":"g-05","lang":"en","question":"What is the return window?","facts":["14"]}
+{"id":"g-06","lang":"ar","question":"مين شركة الشحن بتاعتكم؟","facts":["بوسطة"]}
+{"id":"g-07","lang":"en","question":"Which courier do you use?","facts":["Bosta"]}
+{"id":"g-08","lang":"ar","question":"بكام بلسم الشعر؟","facts":["350"]}
+{"id":"g-09","lang":"ar","question":"سعر سيروم تفتيح الوجه كام؟","facts":["390"]}
+{"id":"g-10","lang":"en","question":"How much is the body mist?","facts":["240"]}
+{"id":"g-11","lang":"ar","question":"مين مؤسس لوفيرا؟","facts":["مصر"]}
+{"id":"g-12","lang":"ar","question":"بتقبلوا الدفع عند الاستلام؟","facts":["الدفع"]}
+{"id":"f-01","lang":"ar","question":"هل السيروم مناسب للبشرة الدهنية؟","general":["oily","دهني"]}
+{"id":"f-02","lang":"en","question":"What is the best routine for oily skin?","general":["oily"]}
+{"id":"f-03","lang":"en","question":"How often should I use sunscreen?","general":["SPF"]}
+{"id":"f-04","lang":"ar","question":"إزاي أختبر منتج جديد على بشرتي؟","general":["patch","حساس"]}
+{"id":"f-05","lang":"en","question":"How long can I keep an opened serum?","general":["12"]}
+{"id":"f-06","lang":"ar","question":"هل الشحن السريع متاح في مصر عموماً؟","general":["courier","شحن"]}
+{"id":"f-07","lang":"en","question":"Is hair fall normal?","general":["50"]}
+{"id":"f-08","lang":"ar","question":"إيه أفضل روتين للشعر المتقصف؟","general":["hair","شعر"]}
