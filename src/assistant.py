@@ -149,7 +149,10 @@ class Assistant:
         if price is not None:
             return price
         score, top = hits[0]
-        quoted = [c for s_, c in hits if c.get("kind") == top.get("kind") and s_ >= score * SAME_DOC_RATIO][:3]
+        same = [c for s_, c in hits if c.get("kind") == top.get("kind") and s_ >= score * SAME_DOC_RATIO]
+        # a whole-page passage is a retrieval target, not a quotable answer: prefer the section that carries the fact
+        sections = [c for c in same if c["section"] != "whole page"]
+        quoted = (sections or same)[:3]
         ok, reason = gate.check(question, " ".join(c["section"] + " " + c["text"] for c in quoted),
                                 set().union(*[set(c["tokens"]) for c in quoted]), require_focus=False)
         if not ok:

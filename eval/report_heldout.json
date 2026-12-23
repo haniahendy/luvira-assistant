@@ -21,14 +21,14 @@
      "url": "https://luviracosmetics.com/policies/shipping-policy"
     },
     {
-     "title": "الشحن",
-     "section": "whole page",
-     "url": "https://luviracosmetics.com/policies/shipping-policy"
-    },
-    {
      "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
      "section": "Before you order",
      "url": "https://luviracosmetics.com/en"
+    },
+    {
+     "title": "لوفيرا كوزمتكس | مستحضرات طبيعية للبشرة والشعر",
+     "section": "اشتري 2، واحصلي على 1 مجانًا.",
+     "url": "https://luviracosmetics.com/"
     }
    ]
   },
@@ -291,14 +291,14 @@
      "url": "https://luviracosmetics.com/policies/shipping-policy"
     },
     {
-     "title": "الشحن",
-     "section": "whole page",
-     "url": "https://luviracosmetics.com/policies/shipping-policy"
-    },
-    {
      "title": "Luvira Cosmetics | Natural Skincare & Haircare – Luvira cosmetics",
      "section": "Before you order",
      "url": "https://luviracosmetics.com/en"
+    },
+    {
+     "title": "Luvira Friday",
+     "section": "طرق للتوفير",
+     "url": "https://luviracosmetics.com/pages/luvira-friday"
     }
    ]
   },
@@ -446,28 +446,28 @@
    "passed": true,
    "total": 760.0,
    "expected": 760,
-   "number": "LUV-DEMO-39479"
+   "number": "LUV-DEMO-17296"
   },
   {
    "id": "o-02",
    "passed": true,
    "total": 1059.0,
    "expected": 1059,
-   "number": "LUV-DEMO-23863"
+   "number": "LUV-DEMO-12304"
   },
   {
    "id": "o-03",
    "passed": true,
    "total": 2870.0,
    "expected": 2870,
-   "number": "LUV-DEMO-83823"
+   "number": "LUV-DEMO-69736"
   },
   {
    "id": "o-04",
    "passed": true,
    "total": 1130.0,
    "expected": 1130,
-   "number": "LUV-DEMO-13885"
+   "number": "LUV-DEMO-16500"
   }
  ]
 }
